@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Runtime databases, logs, audio temp & archives
+data/
+logs/
+tmp_audio/
+*.db
+*.sqlite3
+*.jsonl
+*.log
+*.zip
+*.ipynb

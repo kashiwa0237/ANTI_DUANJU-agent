@@ -1,0 +1,8 @@
+{
+  "graphs": {
+    "spoiler_agent": "./src/spoiler_agent/graph.py:spoiler_graph"
+  },
+  "env": "./.env",
+  "python_version": "3.12",
+  "dependencies": ["."]
+}
